@@ -1,0 +1,30 @@
+# Configuración de tickers por categoría
+large_caps:
+  - AAPL   # Apple
+  - MSFT   # Microsoft
+  - GOOGL  # Google
+  - AMZN   # Amazon
+  - TSLA   # Tesla
+  - META   # Meta
+  - NVDA   # NVIDIA
+  - JPM    # JPMorgan
+  - V      # Visa
+  - UNH    # UnitedHealth
+
+medium_caps:
+  - SQ     # Block
+  - SHOP   # Shopify
+  - SNOW   # Snowflake
+  - DDOG   # Datadog
+  - NET    # Cloudflare
+
+etfs:
+  - SPY    # S&P 500
+  - QQQ    # Nasdaq
+  - DIA    # Dow Jones
+  - IWM    # Russell 2000
+
+sectors:
+  technology: [AAPL, MSFT, GOOGL, NVDA]
+  financial: [JPM, V, MA]
+  healthcare: [UNH, JNJ, PFE]

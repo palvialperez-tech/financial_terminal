@@ -96,7 +96,7 @@ No constituye asesoramiento financiero. Siempre consulta con un profesional ante
 MIT License - Ver archivo LICENSE
 
 👤 Autor
-Pablo Alvarez - @palvialperez-tech
+Patricio Alvial - @palvialperez-tech
 
 ⭐ Agradecimientos
 Yahoo Finance (yfinance) por los datos
